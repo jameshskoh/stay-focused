@@ -2,7 +2,7 @@
   "name": "stay-focused",
   "type": "module",
   "dependencies": {
-    "js-yaml": "^4.1.0"
+    "js-yaml": "^4.3.0"
   },
   "devDependencies": {
     "vitest": "^2.0.0",
